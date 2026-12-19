@@ -1032,7 +1032,7 @@ const songs = [
     artist: "El lobo y la sociedad privada",
     year: 2004,
     audio:
-            "musica/🎶Si Te Vas Que Haré - El Lobo y La Sociedad Privada🎶#viral #music #fyp.mp3"
+            "musica/Si Te Vas Que Haré - El Lobo y La Sociedad Privada#viral #music #fyp.mp3"
 },
 
 
